@@ -3,3 +3,43 @@
 Changes in each Pitter release, newest first. Installers and `SHA256SUMS` are on the [releases page](https://github.com/inho-team/pitter-releases/releases).
 
 Add a `## vX.Y.Z` section here before the release tag is pushed. Describe what changes for the person using Pitter. Leave out internal links, pull request titles and source code details.
+
+## v0.6.3
+
+### Install this version to keep getting updates
+
+Pitter now looks for updates on this repository's [releases page](https://github.com/inho-team/pitter-releases/releases). Versions up to v0.6.2 look in the previous location, which will close. If your app says no release is available, download the installer from the releases page and install it over your current version. Your chats and settings stay on your computer.
+
+From this version on, Pitter checks that an update was signed by the Pitter release key before installing it.
+
+### New
+
+- **Local projects.** Open a folder or Git checkout you approve on your computer, then read, edit and work on it from chat.
+- **Run and debug.** Run Node and Python programs from **Logs**, stop at a breakpoint, step through the code and draft a question for the assistant. You can also record the timing and status of requests from one Pitter browser tab.
+- **App permissions.** For each app on your computer, choose whether a chat must ask, can only read, can control it for a limited time, or is blocked. Blocked apps and windows are hidden when you share the screen.
+- **Action history.** See the steps a chat took in your apps and erase the record.
+- **Remote execution.** Invite another computer to run work in your projects. Invite only a computer you trust, because its terminal commands run as you and can change files outside the project.
+- **Google Drive.** Browse, upload, rename and move files. Choose which folders agents can read or upload to.
+- **Chat archive.** Save a private copy of your chats with `pitter export chats` and check it offline with `pitter export verify`. The file is readable text, so keep it in a private folder.
+- **Daily search trends.** Choose countries in Settings to get ideas for videos. Every country is off until you choose it.
+- **First steps.** The setup guide helps you start a chat on your computer. After you pair a phone, you can practice answering an approval without running a task.
+
+### Changed
+
+- Antigravity replaces Gemini CLI. Bots that used Gemini CLI now use Antigravity with its default model. Check their settings before you give them new work.
+- Buttons, headers, dialogs and toolbars look and behave the same way across screens.
+- Notifications leave out the model name, so more of the question or result fits.
+- Before you add an MCP server, Pitter shows what it will run or connect to.
+
+### Fixed
+
+- Pitter recovers windows that stop responding and closes more reliably.
+- Scheduled work missed while the computer was asleep runs if it is up to 60 minutes late on the same day.
+- Messages to an agent are confirmed as sent, and work that shares a folder runs one task at a time.
+- Conversations keep the same width and follow live progress only while you are at the bottom.
+- A GitHub account stays connected after a temporary connection error.
+
+### Security and privacy
+
+- Stricter checks on pairing attempts, local connections, file paths and the permissions given to agents.
+- Bug reports hide more kinds of addresses and credentials. Read the preview before you post, because reports are public.
