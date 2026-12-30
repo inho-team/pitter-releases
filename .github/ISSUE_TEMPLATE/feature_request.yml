@@ -1,0 +1,40 @@
+name: Feature request / 기능 제안
+description: Suggest an improvement for Pitter. / Pitter 개선 아이디어를 알려 주세요.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / 해결하려는 불편
+      description: What is hard or missing today? / 지금 어떤 점이 불편하거나 부족한지 적어 주세요.
+      placeholder: When I ... / ...할 때 불편합니다.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Desired behavior / 원하는 동작
+      description: What Pitter should do instead. / 대신 어떻게 동작하면 좋을지 적어 주세요.
+      placeholder: Pitter should ... / Pitter가 ...하면 좋겠습니다.
+    validations:
+      required: true
+  - type: dropdown
+    id: audience
+    attributes:
+      label: Audience / 대상
+      description: Who would use this? / 주로 누구에게 필요한 기능인가요?
+      options:
+        - Developer / 개발
+        - 'Video & Creator / 영상·크리에이터'
+        - Mobile / 모바일
+        - Team / 협업
+        - All / 공통
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Examples or alternatives / 참고 예시·대안
+      description: Examples from other tools, mockups or alternatives you considered. Use fictional data. / 다른 도구의 사례, 시안, 고려한 대안을 적어 주세요. 가상의 데이터를 사용하세요.
+    validations:
+      required: false
