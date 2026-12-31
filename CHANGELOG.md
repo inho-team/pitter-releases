@@ -4,6 +4,27 @@ Changes in each Pitter release, newest first. Installers and `SHA256SUMS` are on
 
 Add a `## vX.Y.Z` section here before the release tag is pushed. Describe what changes for the person using Pitter. Leave out internal links, pull request titles and source code details.
 
+## v0.6.5
+
+### Choose when to update
+
+Open the update page in Settings to turn on either option. Both are off by default.
+
+- **Install when idle** installs a downloaded update after ten minutes without keyboard or mouse input. Pitter waits if you have unsaved text, work in progress or audio playing. On Windows, close local terminals in Pitter when you are ready to update.
+- **Update linked computers** updates the Pitter service on compatible computers one at a time. It skips a computer while its agents are working or you are viewing its screen.
+
+### Chat and command line
+
+- In the phone demo, the handoff button now sits beside your draft. A successful stop request no longer looks like an error.
+- Use `pitter task send <id> --body-file message.txt --interrupt` to stop a running task and send new instructions. If Pitter cannot confirm the stop or another message is waiting, it leaves your new message unsent.
+- Commands run with `--json` now report failures as JSON so scripts can read the reason.
+
+### Install this version
+
+On a Mac with v0.6.4, choose **Update**. If a disk image opens, quit Pitter and drag the new app into Applications to replace the previous copy.
+
+On Windows x64, save your work and compare the installer's SHA-256 with `SHA256SUMS` on the [releases page](https://github.com/inho-team/pitter-releases/releases/tag/v0.6.5) before running it. Windows may warn you that the installer is unsigned.
+
 ## v0.6.4
 
 You can start a chat in a project folder and resume work on a Mac or Windows PC without installing or running Orca.
