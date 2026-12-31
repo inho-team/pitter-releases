@@ -4,6 +4,30 @@ Changes in each Pitter release, newest first. Installers and `SHA256SUMS` are on
 
 Add a `## vX.Y.Z` section here before the release tag is pushed. Describe what changes for the person using Pitter. Leave out internal links, pull request titles and source code details.
 
+## v0.6.7
+
+### Updates
+
+- After an update, Pitter opens the new version's screens right away. In v0.6.6, an old screen could stay open and Settings could fail to load.
+- If a panel fails to load, you can retry it without losing the rest of your workspace.
+
+### Chat
+
+- Expand a changed file to see its added and removed lines. Copy the change, or choose **Show full diff** when it is long.
+- When a bot is waiting for an answer, an empty message box points you to the question above it.
+- **Hand off to agent** now follows the dark theme and fits on phone screens.
+- On iPhone, tapping the message box in Safari no longer zooms the page.
+
+### Projects and folders
+
+- **Settings → Projects** shows your projects as cards and opens the first one for you.
+- After you clean up folders, Pitter shows how many were removed, how many are still being removed and the estimated space freed.
+- If a folder path cannot be opened, it stays in the field so you can correct it. You can also return to the current folder.
+
+### Before you update
+
+This version updates the database on your computer, and older versions of Pitter cannot open it afterwards. Back up your Pitter data first if you may need to go back.
+
 ## v0.6.6
 
 ### Find conversations and tools
