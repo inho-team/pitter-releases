@@ -24,6 +24,10 @@ Add a `## vX.Y.Z` section here before the release tag is pushed. Describe what c
 - After you clean up folders, Pitter shows how many were removed, how many are still being removed and the estimated space freed.
 - If a folder path cannot be opened, it stays in the field so you can correct it. You can also return to the current folder.
 
+### Browser extensions
+
+With more than one extension on, toolbar buttons keep updating their badges, titles and popups. Before, loading another extension could stop them without a message.
+
 ### Before you update
 
 This version updates the database on your computer, and older versions of Pitter cannot open it afterwards. Back up your Pitter data first if you may need to go back.
