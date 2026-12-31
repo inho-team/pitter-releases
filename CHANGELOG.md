@@ -4,6 +4,24 @@ Changes in each Pitter release, newest first. Installers and `SHA256SUMS` are on
 
 Add a `## vX.Y.Z` section here before the release tag is pushed. Describe what changes for the person using Pitter. Leave out internal links, pull request titles and source code details.
 
+## v0.6.4
+
+You can start a chat in a project folder and resume work on a Mac or Windows PC without installing or running Orca.
+
+When you start a new thread, the bot can refer to parts of its recent conversations in that room. For a follow-up about a specific answer, reply in its original thread.
+
+### Install the update
+
+- **Mac.** If you use v0.6.3 or earlier, quit Pitter, open the downloaded disk image and drag Pitter into Applications to replace the previous copy. Reopen Pitter. For later updates, Pitter can replace itself and reopen after you choose **Update**. If the disk image opens instead, repeat the manual steps.
+- **Windows x64.** Save your work before installing. Windows may warn you that the installer is unsigned. Check its SHA-256 against `SHA256SUMS` on the [releases page](https://github.com/inho-team/pitter-releases/releases) before running it.
+
+### Reconnect your devices
+
+After your first upgrade to this version, pair your phones and remote computers again. Review remote access permissions before sharing a screen or running commands.
+
+- **Phone.** Generate a new one-time QR code on the computer that hosts your projects. Scan it with your trusted phone. Repeat for each host.
+- **Remote desktop.** If you run a local server and want to use another computer, choose **Connect to Another Computer…** in the Pitter menu on Mac or the tray menu on Windows. Select **Change**, quit Pitter completely and reopen it. If you already use a remote server, stay in remote mode. To pair again, use a fresh pairing link from the computer you want to connect to. Switching hosts does not move your chats or files.
+
 ## v0.6.3
 
 ### Install this version to keep getting updates
