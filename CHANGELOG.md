@@ -8,6 +8,8 @@ Add a `## vX.Y.Z` section here before the release tag is pushed. Describe what c
 
 You can start a chat in a project folder and resume work on a Mac or Windows PC without installing or running Orca.
 
+When you start a new thread, the bot can refer to parts of its recent conversations in that room. For a follow-up about a specific answer, reply in its original thread.
+
 ### Install the update
 
 - **Mac.** If you use v0.6.3 or earlier, quit Pitter, open the downloaded disk image and drag Pitter into Applications to replace the previous copy. Reopen Pitter. For later updates, Pitter can replace itself and reopen after you choose **Update**. If the disk image opens instead, repeat the manual steps.
