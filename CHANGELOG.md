@@ -4,6 +4,19 @@ Changes in each Pitter release, newest first. Installers and `SHA256SUMS` are on
 
 Add a `## vX.Y.Z` section here before the release tag is pushed. Describe what changes for the person using Pitter. Leave out internal links, pull request titles and source code details.
 
+## v0.6.6
+
+### Find conversations and tools
+
+- Open **Notifications** to see replies across workspaces. Filter by **Unread** or **Needs you**, then select a reply to open its thread.
+- Use **Workspaces** to switch projects, rename a workspace or change its folder. Removing a workspace from the list leaves the files on disk.
+- **Channels** brings channels and direct messages together. Open **Team** to manage bots and groups.
+- In **Settings → General → App rail**, choose whether to show Database, SFTP, SSH, Drive and Work floor. SFTP opens the file browser and SSH opens a terminal. Hiding a tool keeps your saved connections.
+
+### Ticket handoffs
+
+Bots can pick up pending messages after a restart. Automated workspace tasks also send fewer completion alerts.
+
 ## v0.6.5
 
 ### Choose when to update
