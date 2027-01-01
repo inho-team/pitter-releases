@@ -4,6 +4,42 @@ Changes in each Pitter release, newest first. Installers and `SHA256SUMS` are on
 
 Add a `## vX.Y.Z` section here before the release tag is pushed. Describe what changes for the person using Pitter. Leave out internal links, pull request titles and source code details.
 
+## v0.6.8
+
+### Opening Pitter
+
+- A small start window appears as soon as you open Pitter and shows what it is doing until your workspace is ready.
+- With **Install when idle** turned on, Pitter also looks for a new version when you open it and installs it first. Choose **Skip and open** if you do not want to wait. On Windows, it does not do this while terminals from an earlier run are still open.
+- On Windows, a pause of about a third of a second at every start is gone.
+
+### Chat
+
+- Direct messages and channels group messages into bubbles and show who is taking part.
+- When you reply, the message you are answering appears above the message box.
+- If you have scrolled up, a button takes you to the latest message.
+- A message that holds only a GitHub issue or pull request link appears as a card.
+- In the phone app, the message box and the send button share one row. Mentions, skills and resizing are in the **+** menu.
+
+### Tickets and notifications
+
+- Open **Activity** in a ticket to see what changed, who changed it and when.
+- Approvals, questions and paused work that wait for you are listed together in **Notifications**. Selecting one opens its conversation.
+
+### Projects
+
+- In **Settings → Projects**, add a folder and choose the team, lead bot, model and reply language that new work in that project starts with.
+- You can also do this from a phone. The connected computer asks you to confirm the folder first.
+
+### Settings
+
+- On a phone, settings are split into pages you can search.
+- On a computer, the last item in the settings list is no longer hidden behind the footer.
+- If usage cannot be loaded, Pitter tells you whether to sign in again or refresh.
+
+### Fixes
+
+- A double click on a button that opens a question no longer closes the question at once.
+
 ## v0.6.7
 
 ### Updates
