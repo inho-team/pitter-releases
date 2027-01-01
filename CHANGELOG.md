@@ -25,6 +25,10 @@ Add a `## vX.Y.Z` section here before the release tag is pushed. Describe what c
 - In a wide window, choose **View link details** on a GitHub card to see it beside the conversation.
 - If Pitter watches that pull request, the card also shows its title and the number of changed lines.
 
+### Agents
+
+- When an agent fails the same task three times in a row, Pitter stops handing it out again. Look at what went wrong, then ask your bot to try once more if you want to continue.
+
 ## v0.6.8
 
 ### Opening Pitter
