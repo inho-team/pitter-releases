@@ -4,6 +4,27 @@ Changes in each Pitter release, newest first. Installers and `SHA256SUMS` are on
 
 Add a `## vX.Y.Z` section here before the release tag is pushed. Describe what changes for the person using Pitter. Leave out internal links, pull request titles and source code details.
 
+## v0.6.9
+
+### Opening Pitter
+
+- Pitter opens even when another program uses the port it used last time. Before, it asked you to quit Pitter although it was not running.
+- When Pitter cannot start, the reason is shown in the language of the app.
+
+### Phones and other computers
+
+- A phone you connect from now on can look at everything, but needs the admin unlock to send messages, change files, run anything or control a screen. To change this, use **Lock sending, editing, execution and control** next to the phone on the computer that runs Pitter. Phones you have already connected keep their access.
+- Agents that use the `pitter` command on another computer can now read and message only the chats on that computer. To let them reach chats elsewhere, turn on **Allow chats on other computers** for it on the computer that runs Pitter. Computers that were already allowed everything stay that way.
+
+### Terminals
+
+- The terminal list shows which program is running and in which folder, on the computer, in the phone app and in `pitter terminal list`. On Windows, the folder may be missing for some shells.
+
+### Chat
+
+- In a wide window, choose **View link details** on a GitHub card to see it beside the conversation.
+- If Pitter watches that pull request, the card also shows its title and the number of changed lines.
+
 ## v0.6.8
 
 ### Opening Pitter
